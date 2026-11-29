@@ -1,1 +1,25 @@
-PLACEHOLDER
+{
+  "id": "future-cfo-dp-2026-11-29",
+  "title": "AI Agents Are Spending: Are CFOs in Control?",
+  "subtitle": "Bain survey shows 77% of finance leaders report unexpected agentic AI costs, yet only 17% are highly concerned. Real-time spending by agents is outrunning traditional controls.",
+  "date": "2026-11-29",
+  "category": "AI Governance, Cost Control & CFO Judgment",
+  "topics": ["Bain AI Agents Report", "agentic AI costs", "CFO control", "real-time finance", "unit economics", "governance"],
+  "description": "HBS-style teaching case dated 29 November 2026. Publicly reported facts from Bain & Company report 'AI Agents Are Spending. Are CFOs in Control?' (23 November 2026): survey of 150 CFOs and senior finance leaders at companies with >$1 billion revenue in North America and Europe. 77% report unexpected or unbudgeted agentic AI costs; only 17% very or extremely concerned. 97% expect spending to rise over next two years (66% by at least 25%). Visibility is low: only 10% capture nearly all related spend in formal reporting, 16% can forecast next quarter within 10%, only 8% very confident they see all usage including shadow tools. Only 17% can automatically throttle or stop agents at spending limits. Just 6% consistently measure AI unit economics, though those who do report stronger returns. 61% of pilots say returns met or exceeded expectations. Ties to Intuit continuous finance vision, Canadian CFO ownership of AI decisions (CPA Ontario), and HBS case themes on financing AI-led growth.",
+  "thumbnail": "77% OF CFOs SEE UNEXPECTED AI AGENT COSTS. ONLY 17% ARE HIGHLY CONCERNED.",
+  "presentation": "Future_CFO_DP_Daily_2026-11-29.pptx",
+  "pdf": "Future_CFO_DP_Daily_2026-11-29.pdf",
+  "audio": "Future_CFO_DP_Daily_2026-11-29_Indian_English.mp3",
+  "video": "Future_CFO_DP_Daily_2026-11-29_Synced.mp4",
+  "teaser": "Future_CFO_DP_Daily_2026-11-29_Teaser_60s.mp4",
+  "duration": "8 minutes",
+  "featured": true,
+  "tags": ["CFO", "agentic AI", "cost control", "Bain", "governance", "finance students", "Future CFO_DP", "Dr Debasis Pahi"],
+  "sources": [
+    "Bain & Company, AI Agents Are Spending. Are CFOs in Control? November 23, 2026. Survey of 150 CFOs and senior finance leaders.",
+    "PR Newswire / Bain press release, November 23, 2026.",
+    "Intuit / CFO Dive, Ashley Still on continuous real-time finance, November 2026.",
+    "CPA Ontario, The CFO Vantage Point report, November 26, 2026.",
+    "Harvard Business School Case 227-019, Becoming Superhuman: Financing AI-Led Growth, Mark Egan, August 2026 (public abstract)."
+  ]
+}

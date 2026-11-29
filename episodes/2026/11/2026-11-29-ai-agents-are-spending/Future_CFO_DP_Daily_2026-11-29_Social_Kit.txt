@@ -1,1 +1,71 @@
-PLACEHOLDER
+Future CFO_DP Daily – 29 November 2026
+AI Agents Are Spending: Are CFOs in Control?
+Created and Copyright by Dr. Debasis Pahi | Future CFO_DP
+Tagline: Preparing Business Students for the AI-Powered Economy
+
+=== YOUTUBE ===
+Title: AI Agents Are Spending Your Money: Why 77% of CFOs See Unexpected Costs but Only 17% Are Worried | Future CFO_DP
+Description:
+On 23 November 2026 Bain & Company released a survey of 150 CFOs at large companies. 77% report unexpected agentic AI costs. Only 17% are highly concerned. Agents are spending in real time while traditional finance controls lag.
+
+In this 8-minute briefing we unpack the Bain findings, the visibility gap, the control gap, and what it means for finance students and future CFOs. We connect it to real-time finance visions at Intuit and Canadian CFO ownership of AI decisions.
+
+Watch, then download the full HBS-style teaching case and slides from the link below.
+
+Chapters:
+0:00 The Bain Surprise
+1:45 The Visibility Gap
+3:30 Real-Time Controls Still Rare
+5:15 What Good Looks Like
+6:45 Implications for Future CFOs
+
+Sources: Bain & Company (23 Nov 2026), CPA Ontario, Intuit/CFO Dive, HBS Case 227-019 abstract.
+
+#FutureCFO #AgenticAI #CFO #Finance #AI #BusinessStudents #DrDebasisPahi
+
+=== LINKEDIN ===
+Hook: 77% of CFOs just reported unexpected agentic AI costs. Only 17% are highly concerned. That gap is the story of the next two years in finance.
+
+Post:
+Bain surveyed 150 senior finance leaders at companies above $1 billion in revenue. The results landed on 23 November 2026.
+
+Key numbers:
+• 77% saw unexpected or unbudgeted agentic AI costs
+• Only 17% are very or extremely concerned about controlling them
+• 97% expect spending to rise; 66% expect at least 25% growth
+• Only 10% capture nearly all related spend in formal reporting
+• Only 17% can automatically stop or slow an agent that hits a limit
+
+AI agents make spending decisions in real time. Most finance controls still work on yesterday’s data.
+
+Canadian research from CPA Ontario shows finance leaders already own most AI decisions. Intuit’s vision is continuous, not monthly, close. The control systems have not caught up.
+
+Future CFOs will be judged on whether they can see, measure, and govern this spend before the board asks the hard questions.
+
+Full 8-minute briefing, HBS-style case, and slides: [GitHub Pages link]
+
+#FutureCFO #AgenticAI #CFOLeadership #FinanceTransformation #AIGovernance
+
+=== INSTAGRAM ===
+Caption:
+77% of CFOs. Unexpected AI agent costs. Only 17% highly concerned.
+
+That is not a technology problem. It is a control problem.
+
+Swipe through the key Bain numbers and what they mean for the next generation of finance leaders.
+
+Full episode + teaching case in bio / link in story.
+
+#FutureCFO #AgenticAI #CFO #FinanceStudents #AI #BusinessSchool #DrDebasisPahi
+
+=== X (Twitter) ===
+77% of CFOs report unexpected agentic AI costs.
+Only 17% are highly concerned.
+
+Bain survey of 150 large-company finance leaders (23 Nov 2026).
+
+Agents spend in real time. Most controls still look at yesterday.
+
+Full briefing + case: [link]
+
+#FutureCFO #AgenticAI
