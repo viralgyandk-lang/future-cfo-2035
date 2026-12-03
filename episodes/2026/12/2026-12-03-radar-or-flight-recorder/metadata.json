@@ -1,0 +1,24 @@
+{
+  "id": "future-cfo-dp-2026-12-03",
+  "title": "Radar or Flight Recorder? Closing the AI Readiness Gap for Indian CFOs",
+  "subtitle": "Grant Thornton readiness figures, Avalara pressure data and Wolters Kluwer APAC survey land in the first days of December 2026. A composite mid-cap metals CFO must decide whether to scale agentic forecasting now or build the foundation first.",
+  "date": "2026-12-03",
+  "category": "AI Readiness, Governance & CFO Judgment",
+  "topics": ["Grant Thornton AI readiness", "Avalara CFO survey", "Wolters Kluwer APAC CFOs", "agentic AI", "governance gap", "radar vs flight recorder"],
+  "description": "HBS-style teaching case dated 3 December 2026. Publicly reported facts: Wolters Kluwer executives at BW Future Finance Office (Nishant Vyas: CFO office should act like a radar rather than a flight recorder). Grant Thornton survey cited by Wolters Kluwer: 99% of finance leaders confident about AI prospects over next 12 months; team preparedness 41.6%; infrastructure readiness ~14%; proof of implementation 8%. Avalara survey (>1,500 finance leaders): 85% of Indian CFOs face moderate/significant pressure to demonstrate AI value; 71% say pressure focuses on rapid deployment over governance; only 7% report governance takes priority; ~30% have not updated internal controls for AI systems that take or recommend actions. Wolters Kluwer report: 83% of APAC CFOs say AI is reshaping finance (global 85%); 72% expect significant operational influence within 3 years in FP&A, forecasting, scenario modelling, risk and compliance. Composite firm: Eastern Alloys Pvt Ltd. Composite decision-maker: CFO Priya Sharma.",
+  "thumbnail": "99% CONFIDENT. 8% HAVE PROOF. THE READINESS GAP IS THE CFO DECISION.",
+  "presentation": "Future_CFO_DP_Daily_2026-12-03.pptx",
+  "pdf": "Future_CFO_DP_Daily_2026-12-03.pdf",
+  "audio": "Future_CFO_DP_Daily_2026-12-03_Indian_English.mp3",
+  "video": "Future_CFO_DP_Daily_2026-12-03_Synced.mp4",
+  "teaser": "Future_CFO_DP_Daily_2026-12-03_Teaser_60s.mp4",
+  "duration": "6 minutes",
+  "featured": true,
+  "tags": ["CFO", "AI readiness", "governance", "agentic AI", "Wolters Kluwer", "Avalara", "Grant Thornton", "finance students", "Future CFO_DP", "Dr Debasis Pahi"],
+  "sources": [
+    "BW CFO World, 'AI Can Help CFOs Move From Reporting To Strategic Planning', 28 November 2026 (Wolters Kluwer executives Nishant Vyas and Mahima Arya; Grant Thornton readiness figures).",
+    "BW CFO World, 'Finance Leaders Face AI Pressure As Governance Falls Behind', 23 July 2026 (Avalara survey of >1,500 finance leaders).",
+    "BW CFO World, '83% Of APAC CFOs Say AI Is Reshaping Finance: Report', 3 December 2026 (Wolters Kluwer report; 1,672 senior finance leaders, 484 from APAC).",
+    "BW CFO World, 'CFOs Must Build Trust In AI As Finance Role Moves Beyond Reporting', 10 June 2026."
+  ]
+}
