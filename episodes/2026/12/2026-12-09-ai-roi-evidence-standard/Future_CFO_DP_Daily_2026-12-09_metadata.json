@@ -1,0 +1,30 @@
+{
+  "episode_id": "2026-12-09-ai-roi-evidence-standard",
+  "date": "2026-12-09",
+  "title": "Measuring What Matters: Why Half of European CFOs Cannot Prove AI’s Value",
+  "short_slug": "ai-roi-evidence-standard",
+  "tagline": "Preparing Business Students for the AI-Powered Economy",
+  "brand": "Future CFO_DP",
+  "creator": "Dr. Debasis Pahi",
+  "copyright": "Created and Copyright by Dr. Debasis Pahi",
+  "files": {
+    "presentation": "Future_CFO_DP_Daily_2026-12-09.pptx",
+    "pdf": "Future_CFO_DP_Daily_2026-12-09.pdf",
+    "audio": "Future_CFO_DP_Daily_2026-12-09_Indian_English.mp3",
+    "script": "Future_CFO_DP_Daily_2026-12-09_Script.docx",
+    "synced_video": "Future_CFO_DP_Daily_2026-12-09_Synced.mp4",
+    "teaser": "Future_CFO_DP_Daily_2026-12-09_Teaser_60s.mp4",
+    "metadata": "Future_CFO_DP_Daily_2026-12-09_metadata.json",
+    "social_kit": "Future_CFO_DP_Daily_2026-12-09_Social_Kit.txt"
+  },
+  "key_facts": [
+    "Deloitte European CFO Survey Autumn 2026: 50% of CFOs cannot quantify AI impact",
+    "42% using AI for transactional finance processes",
+    "41% lack formal ROI framework for AI in finance",
+    "ACCA Agentic Shift report (2 Dec 2026): best models pass <25% of full accounting tasks"
+  ],
+  "philosophy": "AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.",
+  "site_url": "https://viralgyandk-lang.github.io/future-cfo-2035/",
+  "github_repo": "viralgyandk-lang/future-cfo-2035",
+  "episode_folder": "episodes/2026/12/2026-12-09-ai-roi-evidence-standard"
+}
