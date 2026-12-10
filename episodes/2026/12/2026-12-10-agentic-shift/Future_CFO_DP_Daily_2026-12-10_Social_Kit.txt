@@ -1,0 +1,66 @@
+FUTURE CFO_DP SOCIAL KIT
+Date: 10 December 2026
+Title: The Agentic Shift – Human Judgment Must Lead AI Autonomy in Finance
+Based on: ACCA Report “The Agentic Shift” (December 2026)
+
+=== YOUTUBE ===
+Title: The Agentic Shift: Why CFOs Must Lead AI Agents with Human Judgment | Future CFO_DP
+Description:
+In this Future CFO_DP daily briefing, we examine the December 2026 ACCA report “The Agentic Shift.” Learn where agentic AI creates value in finance today, why reliability remains the binding constraint, and how future CFOs should design controls so that human judgment stays in charge.
+
+Key points:
+• Agentic AI takes actions, not just answers
+• Value in frequent, verifiable, reversible tasks
+• APEX-Accounting: best model passed <1 in 4 close attempts
+• Treat agents like staff: identity, limits, named owner
+• Philosophy: AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.
+
+Tags: FutureCFO, AIFinance, AgenticAI, ACCA, CFO, Accounting, AIAccountability, BusinessStudents, FinanceLeadership
+
+=== LINKEDIN ===
+Post:
+The ACCA just published “The Agentic Shift.” The message is clear: agentic AI can act, but it cannot answer for what it does. People can.
+
+Value today sits in bounded tasks that are frequent, inexpensive to verify, and easy to reverse. Yet the APEX-Accounting benchmark shows the best model still fails more than three out of four realistic month-end close attempts.
+
+For future CFOs the lesson is governance, not just technology. Give every agent an identity, clear limits, and a named owner. Then apply the same controls you already use for people.
+
+AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.
+
+Full daily pack (slides, case, audio) available on the Future CFO_DP site.
+
+#FutureCFO #AgenticAI #ACCA #FinanceLeadership #AIinAccounting
+
+=== INSTAGRAM ===
+Caption:
+Agentic AI is moving into finance. It can match transactions and flag exceptions. It cannot take responsibility.
+
+ACCA’s new report: capability without consistency. Mostly correct is still wrong in accounting.
+
+Future CFOs will treat agents like staff—with identity, limits, and a human who stands behind every outcome.
+
+AI generates. HUMAN JUDGMENT decides.
+
+#FutureCFO_DP #AgenticShift #AIinFinance #AccountingStudents #CFO2030
+
+=== X (TWITTER) ===
+Thread:
+1/ The ACCA’s December 2026 report “The Agentic Shift” is essential reading for every future CFO.
+
+2/ Agentic AI doesn’t just answer—it acts. Value today is in tasks that are frequent, cheap to check, and easy to reverse.
+
+3/ Reality check: in the APEX-Accounting benchmark the best model passed fewer than 1 in 4 realistic month-end close attempts. Mostly correct is still wrong.
+
+4/ Solution: give every agent a clear identity, defined limits, and a named person who owns the outcome. Human judgment remains the final control.
+
+5/ Philosophy for the AI-powered economy: AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.
+
+#FutureCFO #AgenticAI #ACCA
+
+=== HOOKS ===
+• An AI agent can post a journal entry. It cannot stand in front of the audit committee.
+• Mostly correct is still wrong when the numbers have to be right.
+• The future CFO’s job is not to trust the agent. It is to make the agent trustworthy.
+
+Full assets: slides, HBS-style case, 7–9 min Indian English audio.
+Site: https://viralgyandk-lang.github.io/future-cfo-2035/
