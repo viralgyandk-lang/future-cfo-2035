@@ -1,1 +1,60 @@
-PLACEHOLDER
+FUTURE CFO_DP SOCIAL KIT
+Date: 14 December 2026
+Title: Bajaj Finance’s FINAI Strategy: Building a Proprietary Small Language Model for India’s AI-Powered Lending Economy
+Created and Copyright by Dr. Debasis Pahi
+
+=== YOUTUBE ===
+Title: Bajaj Finance Builds Its Own SLM: FINAI Strategy Explained | Future CFO_DP 14 Dec 2026
+Description:
+On 7 December 2026 Bajaj Finance announced plans to develop a proprietary small language model (BFL SLM) as part of its FINAI strategy. This Future CFO_DP daily examines the publicly reported facts, the rationale for SLMs in Indian BFSI (UPI, Aadhaar, data control, cost), current AI traction (20 million calls, 1,600 crore disbursements, 130 agents), measurement challenges for CFOs, and implications for finance students. Original teaching case included.
+
+Philosophy: AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.
+
+Tags: Bajaj Finance, FINAI, Small Language Model, AI in Finance, Indian BFSI, CFO, Future CFO_DP, Teaching Case, Dr. Debasis Pahi
+
+=== LINKEDIN ===
+Post:
+Bajaj Finance’s Investor Day (7 Dec 2026) made the strategic choice explicit: build a proprietary small language model (BFL SLM) trained on the firm’s own data and domain expertise.
+
+Why SLMs matter in Indian BFSI:
+• Data control (sensitive information stays inside the institution)
+• Cost and scale (lower computation for high-volume tasks)
+• Trust before scale (fine-tuned for specific processes)
+
+Public facts already show traction: 20 million calls processed, ~Rs 1,600 crore disbursed via AI call centres in one quarter, 71% of DIY service by bots, 130 agents in production targeting 204.
+
+For CFOs the measurement question is no longer only cost savings. Efficiency + growth + strategic option value must all be considered. Accounting must verify. Human judgment decides.
+
+Full daily pack (slides, original teaching case, audio, video) available.
+
+#FutureCFODP #AIinFinance #BajajFinance #CFO #IndianBFSI #SmallLanguageModel
+
+=== INSTAGRAM ===
+Caption:
+Bajaj Finance is building its own small language model. Here’s why that matters for Indian finance and for the next generation of CFOs.
+
+20 million calls analysed. 100,000 new offers. Rs 1,600 crore disbursed through AI-powered engagement. And now a proprietary intelligence layer.
+
+Data control. Cost optimisation. Trust before scale.
+
+AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.
+
+Swipe for the full case. Link in bio.
+
+#FutureCFODP #AIinFinance #CFO #BajajFinance #FINAI #BusinessStudents #FinanceEducation
+
+=== X / TWITTER ===
+Thread starter:
+Bajaj Finance (Investor Day 7 Dec 2026) will build its own SLM (BFL SLM) over the next 18–24 months.
+
+Why? UPI/Aadhaar uniqueness, data control, cost at scale, domain specificity.
+
+Already: 20M calls processed → 100k new offers; ~₹1,600 cr disbursed via AI call centres in one quarter; 130 agents live, targeting 204.
+
+CFO question: how do you measure the ROI of proprietary intelligence when pure cost savings are incomplete?
+
+Full case + slides + audio: Future CFO_DP
+
+#AIinFinance #CFO #BajajFinance
+
+Hashtags for all platforms: #FutureCFODP #AIinFinance #BajajFinance #FINAI #SmallLanguageModel #CFO #IndianBFSI #TeachingCase #DrDebasisPahi #BusinessStudents
