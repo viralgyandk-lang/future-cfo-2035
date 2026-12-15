@@ -1,0 +1,23 @@
+{
+  "id": "future-cfo-dp-2026-12-15",
+  "title": "ROI or Existence: The AI Math Indian CFOs Are Rewriting",
+  "subtitle": "Paystand data shows clear operational ROI; Indian CFOs say the old 'deti kitna hai' formula no longer decides whether the firm stays in the game",
+  "date": "2026-12-15",
+  "category": "AI Capital Allocation, ROI Measurement & CFO Judgment",
+  "topics": ["AI ROI", "Paystand CFO Dive research", "Indian CFOs", "efficiency vs existence", "cash application", "governance", "judgment"],
+  "description": "HBS-style teaching case dated 15 December 2026. Public facts: Paystand and CFO Dive Studio research (published 14 December 2026) finds 86% of finance executives say AI is now part of everyday operations; 58% report fewer errors; 45% less manual payment-posting work; 33% faster invoicing; 30% process higher volumes with the same headcount. Workloads rose for 64% while only 43% saw headcount growth. Parallel Indian CFO commentary (BW Businessworld/Salesforce roundtable): Girish Goenka (Piramal Realty) states the traditional return-in-days question has given way to efficiency and existence — if computers do the work and you do not, you may be out of the game. Pankaj M Latoria (Ravago India) proposes a three-dimensional test of efficiency, growth and strategy. Composite decision: CFO Arjun Mehta of Vayu Manufacturing Ltd must decide whether to scale a cash-application AI agent before the January board review or insist on traditional DCF-style proof.",
+  "thumbnail": "86% OF FINANCE TEAMS RUN AI DAILY. 58% REPORT FEWER ERRORS. THE OLD ROI FORMULA IS BEING REWRITTEN.",
+  "presentation": "Future_CFO_DP_Daily_2026-12-15.pptx",
+  "pdf": "Future_CFO_DP_Daily_2026-12-15.pdf",
+  "audio": "Future_CFO_DP_Daily_2026-12-15_Indian_English.mp3",
+  "video": "Future_CFO_DP_Daily_2026-12-15_Synced.mp4",
+  "teaser": "Future_CFO_DP_Daily_2026-12-15_Teaser_60s.mp4",
+  "duration": "4 minutes 10 seconds",
+  "featured": true,
+  "tags": ["AI ROI", "CFO judgment", "Paystand", "cash application", "Indian CFOs", "finance students", "MBA", "Future CFO_DP", "Dr Debasis Pahi"],
+  "sources": [
+    "CFO.com / Paystand (14 December 2026). CFOs reveal where they’re seeing the most ROI from AI. Research with CFO Dive’s Studio: 86% say AI is part of everyday finance operations; 58% fewer errors; 45% less manual payment posting; 33% faster invoicing; 30% higher volume with same headcount; 64% workload increase vs 43% headcount growth.",
+    "BW Businessworld / Salesforce roundtable coverage (Savi Khanna, 17 June 2026). Girish Goenka (Piramal Realty CFO): traditional 'how much return in how many days' has changed; now efficiency and existence question. Pankaj M Latoria (Ravago India Group CFO): efficiency, growth and strategic dimensions. Mankiran Chowhan (Salesforce India MD): ROI is possible today if the data foundation is right.",
+    "Gartner and related analyses (2026). Many individual AI use cases show unclear returns even when overall portfolio is positive; CFOs advised to prioritise strategic alignment and readiness over pure predicted ROI."
+  ]
+}
