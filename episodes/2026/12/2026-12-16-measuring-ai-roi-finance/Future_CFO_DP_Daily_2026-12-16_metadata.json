@@ -1,1 +1,19 @@
-PLACEHOLDER
+{
+  "episode_date": "2026-12-16",
+  "title": "Measuring AI ROI in Finance: Continuous Close, Agentic Controls, and the 2027 Margin Test",
+  "short_slug": "measuring-ai-roi-finance",
+  "brand": "Future CFO_DP",
+  "creator": "Dr. Debasis Pahi",
+  "tagline": "Preparing Business Students for the AI-Powered Economy",
+  "presentation": "Future_CFO_DP_Daily_2026-12-16.pptx",
+  "pdf": "Future_CFO_DP_Daily_2026-12-16.pdf",
+  "audio": "Future_CFO_DP_Daily_2026-12-16_Indian_English.mp3",
+  "video": "Future_CFO_DP_Daily_2026-12-16_Synced.mp4",
+  "teaser": "Future_CFO_DP_Daily_2026-12-16_Teaser_60s.mp4",
+  "script": "Future_CFO_DP_Daily_2026-12-16_Script.docx",
+  "social_kit": "Future_CFO_DP_Daily_2026-12-16_Social_Kit.txt",
+  "description": "Daily briefing on measuring AI ROI in finance functions using public 2026 data from Meta, Paystand, Deloitte, Datarails and Tipalti. Includes original HBS-style teaching case Horizon Retail Limited: The Agentic Close Decision.",
+  "keywords": ["CFO", "AI ROI", "agentic AI", "continuous close", "finance transformation", "Future CFO_DP"],
+  "youtube_title": "Measuring AI ROI in Finance | Continuous Close & Agentic Controls | Future CFO_DP 16 Dec 2026",
+  "youtube_description": "How do CFOs measure AI return when benefits are speed, accuracy and decision quality rather than headcount cuts? Public 2026 data from Meta (close 7→6 days), Paystand (86% everyday use), Deloitte, Datarails and Indian finance leaders. Includes original teaching case.\n\nPhilosophy: AI generates. DATA informs. FINANCE measures. ACCOUNTING verifies. HUMAN JUDGMENT decides.\n\nFuture CFO_DP | Created and Copyright by Dr. Debasis Pahi"
+}
